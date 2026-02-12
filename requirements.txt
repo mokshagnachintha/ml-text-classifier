@@ -1,0 +1,27 @@
+# Core ML and Data Processing
+numpy==2.3.1
+pandas==2.3.1
+scikit-learn==1.7.1
+
+# NLP
+nltk==3.9.1
+
+# Web Framework
+Flask==3.1.1
+
+# ML Experiments and Model Registry
+mlflow==2.8.0
+
+# Data and Pipeline Versioning
+dvc==3.61.0
+
+# Integration and Utility
+python-dotenv==1.1.1
+dagshub==0.5.10
+
+# Development (optional)
+pytest==7.4.3
+pytest-cov==4.1.0
+black==24.1.1
+pylint==3.0.3
+flake8==7.0.0
